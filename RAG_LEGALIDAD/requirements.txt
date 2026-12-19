@@ -1,0 +1,7 @@
+# Versiones directas observadas en el entorno Windows del proyecto (Python 3.11).
+streamlit==1.67.0
+chromadb==1.5.9
+requests==2.34.2
+beautifulsoup4==4.15.0
+Pillow==11.3.0
+pytesseract==0.3.13
