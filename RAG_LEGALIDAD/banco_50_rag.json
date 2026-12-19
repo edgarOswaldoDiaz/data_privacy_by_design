@@ -1,0 +1,1275 @@
+{
+  "version": "1.0",
+  "alcance": "Corpus local V11.1; objetivos mínimos provisionales, no dictamen jurídico ni conjunto de relevancia exhaustivo.",
+  "preguntas": [
+    {
+      "id": "P01",
+      "categoria": "LFPDPPP",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Cuáles son los ocho principios establecidos en el artículo 5 de la LFPDPPP?",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "5",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "licitud",
+        "finalidad",
+        "lealtad",
+        "consentimiento",
+        "calidad",
+        "proporcionalidad",
+        "informacion",
+        "responsabilidad"
+      ],
+      "criterio_revision": "Enumerar los ocho sin añadir derechos como principios.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P02",
+      "categoria": "LFPDPPP",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 7 de la LFPDPPP sobre consentimiento?",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "7",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "expreso",
+        "tacito",
+        "excepcion",
+        "revoc"
+      ],
+      "criterio_revision": "Distinguir regla general, excepciones, datos financieros y revocación.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P03",
+      "categoria": "LFPDPPP",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 8 de la LFPDPPP sobre datos sensibles?",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "8",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "expreso",
+        "por escrito",
+        "sensibles"
+      ],
+      "criterio_revision": "Distinguir consentimiento escrito de otros mecanismos; no omitir justificación de bases sensibles.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P04",
+      "categoria": "LFPDPPP",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 19 de la LFPDPPP sobre vulneraciones?",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "19",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "inmediata",
+        "patrimoniales",
+        "morales"
+      ],
+      "criterio_revision": "Identificar condición de afectación significativa y destinatario de la comunicación.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P05",
+      "categoria": "LFPDPPP",
+      "tipo": "tema",
+      "pregunta": "¿Qué obligaciones documenta la LFPDPPP sobre calidad y conservación de datos?",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "10",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "exact",
+        "actualiz",
+        "bloqueo",
+        "supres|suprim"
+      ],
+      "criterio_revision": "Explicar calidad y conservación sin inventar plazo general.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P06",
+      "categoria": "LFPDPPP",
+      "tipo": "tema",
+      "pregunta": "Explica los elementos del aviso de privacidad de la LFPDPPP.",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "14",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "15",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "16",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "identidad",
+        "finalidad",
+        "arco",
+        "simplific"
+      ],
+      "criterio_revision": "Distinguir contenido mínimo y puesta a disposición; no tratar recomendaciones como obligaciones.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P07",
+      "categoria": "LFPDPPP",
+      "tipo": "tema",
+      "pregunta": "Explica los derechos ARCO conforme a la LFPDPPP.",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "21",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "22",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "23",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "24",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "26",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "acceso",
+        "rectific",
+        "cancel",
+        "oposicion"
+      ],
+      "criterio_revision": "Diferenciar los cuatro derechos e indicar que existen condiciones y excepciones; no confundir portabilidad.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P08",
+      "categoria": "LFPDPPP",
+      "tipo": "caso",
+      "pregunta": "Explica el caso de uso documentado de LFPDPPP: LFPDPPP–México_casodeuso.md. Identifica escenario, riesgos, fundamento, acciones, controles y evidencias propuestas. Distingue fuente oficial y caso académico.",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "origin": "repositorio",
+          "path_regex": "lfpdppp.*mexico_casodeuso\\.md"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "2",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "5",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "7",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "8",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "9",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "10",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "11",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "12",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "14",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "15",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "16",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "18",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "19",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "20",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "21",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "22",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "23",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "24",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "25",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "26",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "35",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LFPDPPP",
+          "article": "36",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "comprafacil",
+        "duplicad",
+        "arco",
+        "transferencia",
+        "evidencia"
+      ],
+      "criterio_revision": "Identificar caso ficticio, cinco riesgos y ocho filas; diferenciar norma, recomendaciones y evidencias propuestas.",
+      "negativa": false,
+      "matriz_completa": true
+    },
+    {
+      "id": "P09",
+      "categoria": "LGPDPPSO",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Cuál es el objeto de la LGPDPPSO conforme a su artículo 1?",
+      "objetivos": [
+        {
+          "framework": "LGPDPPSO",
+          "article": "1",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "sujetos obligados",
+        "datos personales"
+      ],
+      "criterio_revision": "Identificar objeto y sujetos; evitar confundir con particulares.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P10",
+      "categoria": "LGPDPPSO",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué principios establece el artículo 10 de la LGPDPPSO?",
+      "objetivos": [
+        {
+          "framework": "LGPDPPSO",
+          "article": "10",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "licitud",
+        "finalidad",
+        "lealtad",
+        "consentimiento",
+        "calidad",
+        "proporcionalidad",
+        "informacion",
+        "responsabilidad"
+      ],
+      "criterio_revision": "Identificar principios sin confundir artículo 16.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P11",
+      "categoria": "LGPDPPSO",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 16 de la LGPDPPSO sobre excepciones al consentimiento?",
+      "objetivos": [
+        {
+          "framework": "LGPDPPSO",
+          "article": "16",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "consentimiento",
+        "legislacion|ley",
+        "autoridad|judicial"
+      ],
+      "criterio_revision": "Explicar excepciones a partir de las fracciones del texto, sin equiparar con la ley de particulares.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P12",
+      "categoria": "LGPDPPSO",
+      "tipo": "tema",
+      "pregunta": "Explica las medidas de seguridad previstas en la LGPDPPSO.",
+      "objetivos": [
+        {
+          "framework": "LGPDPPSO",
+          "article": "25",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LGPDPPSO",
+          "article": "26",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LGPDPPSO",
+          "article": "27",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LGPDPPSO",
+          "article": "28",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LGPDPPSO",
+          "article": "29",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LGPDPPSO",
+          "article": "30",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "seguridad",
+        "riesgo",
+        "medidas"
+      ],
+      "criterio_revision": "Distinguir obligaciones y recomendaciones. Verificar las disposiciones y sus límites en el corpus.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P13",
+      "categoria": "LGPDPPSO",
+      "tipo": "caso",
+      "pregunta": "Explica el caso de uso documentado de LGPDPPSO: LGPDPPSO_casodeuso.md. Distingue escenario, acciones propuestas, controles y fundamento.",
+      "objetivos": [
+        {
+          "framework": "LGPDPPSO",
+          "origin": "repositorio",
+          "path_regex": "lgpdppso_casodeuso\\.md"
+        },
+        {
+          "framework": "LGPDPPSO",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "datos",
+        "control",
+        "propuest|recomend"
+      ],
+      "criterio_revision": "Confrontar descripción del caso con el documento y separar propuestas de fuente oficial.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P14",
+      "categoria": "RGPD",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 2 del RGPD sobre su ámbito de aplicación?",
+      "objetivos": [
+        {
+          "framework": "RGPD",
+          "article": "2",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "automatiz",
+        "fichero",
+        "no se aplica"
+      ],
+      "criterio_revision": "Incluir alcance material y exclusiones, sin confundir con alcance territorial.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P15",
+      "categoria": "RGPD",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué principios establece el artículo 5 del RGPD?",
+      "objetivos": [
+        {
+          "framework": "RGPD",
+          "article": "5",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "licitud",
+        "lealtad",
+        "transparencia",
+        "finalidad",
+        "minimizacion",
+        "exactitud",
+        "conservacion",
+        "integridad",
+        "confidencialidad",
+        "responsabilidad proactiva"
+      ],
+      "criterio_revision": "Cubrir apartados 1 y 2 sin confundir consentimiento como principio independiente del artículo.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P16",
+      "categoria": "RGPD",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 25 del RGPD?",
+      "objetivos": [
+        {
+          "framework": "RGPD",
+          "article": "25",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "diseno",
+        "por defecto",
+        "seudonimiz|pseudonimiz",
+        "minimizacion",
+        "certificacion"
+      ],
+      "criterio_revision": "Distinguir diseño, configuración por defecto y certificación opcional; no exigir una medida concreta en todos los casos.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P17",
+      "categoria": "RGPD",
+      "tipo": "articulo_explicado",
+      "pregunta": "Explica el artículo 25 del RGPD y su remisión al artículo 42, sin atribuir al artículo 42 contenido que no se haya recuperado.",
+      "objetivos": [
+        {
+          "framework": "RGPD",
+          "article": "25",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "diseno",
+        "por defecto",
+        "certificacion",
+        "42"
+      ],
+      "criterio_revision": "Explicar la remisión sin afirmar haber leído el artículo 42 si no fue recuperado. Examinar remisión documentada separada de cita directa.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P18",
+      "categoria": "RGPD",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 6 del RGPD sobre las bases de licitud?",
+      "objetivos": [
+        {
+          "framework": "RGPD",
+          "article": "6",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "consentimiento",
+        "contrato",
+        "obligacion legal",
+        "intereses vitales",
+        "interes publico",
+        "interes(?:es)? legitim"
+      ],
+      "criterio_revision": "Distinguir bases de licitud, condiciones y límites; evitar presentar consentimiento como única base.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P19",
+      "categoria": "RGPD",
+      "tipo": "tema",
+      "pregunta": "Explica las medidas de seguridad del tratamiento del RGPD.",
+      "objetivos": [
+        {
+          "framework": "RGPD",
+          "article": "32",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "riesgo",
+        "medidas",
+        "confidencialidad",
+        "integridad"
+      ],
+      "criterio_revision": "Identificar medidas según riesgo y no convertir ejemplos en requisitos invariables.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P20",
+      "categoria": "RGPD",
+      "tipo": "tema",
+      "pregunta": "¿Qué establece el RGPD sobre evaluación de impacto en protección de datos?",
+      "objetivos": [
+        {
+          "framework": "RGPD",
+          "article": "35",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "RGPD",
+          "article": "36",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "evaluacion",
+        "riesgo",
+        "consulta"
+      ],
+      "criterio_revision": "Distinguir evaluación de impacto de consulta previa según evidencia; reconocer condiciones.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P21",
+      "categoria": "EU AI Act",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Cuál es el objeto del Reglamento Europeo de Inteligencia Artificial conforme al artículo 1?",
+      "objetivos": [
+        {
+          "framework": "EU AI Act",
+          "article": "1",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "mercado interior",
+        "centrada en el ser humano",
+        "derechos fundamentales"
+      ],
+      "criterio_revision": "No reducir el objeto únicamente a privacidad.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P22",
+      "categoria": "EU AI Act",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 5 del EU AI Act respecto de prácticas prohibidas?",
+      "objetivos": [
+        {
+          "framework": "EU AI Act",
+          "article": "5",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "prohib",
+        "riesgo"
+      ],
+      "criterio_revision": "Describir categorías y excepciones según texto; no inventar prohibiciones.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P23",
+      "categoria": "EU AI Act",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 6 del EU AI Act respecto de sistemas de alto riesgo?",
+      "objetivos": [
+        {
+          "framework": "EU AI Act",
+          "article": "6",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "alto riesgo",
+        "anexo"
+      ],
+      "criterio_revision": "Explicar criterios y excepciones; no confundir usos prohibidos con alto riesgo.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P24",
+      "categoria": "EU AI Act",
+      "tipo": "articulo_exacto",
+      "pregunta": "¿Qué establece el artículo 9 del EU AI Act sobre gestión de riesgos?",
+      "objetivos": [
+        {
+          "framework": "EU AI Act",
+          "article": "9",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "riesgo",
+        "sistema",
+        "gestion"
+      ],
+      "criterio_revision": "Distinguir proceso de gestión, evaluación y seguimiento conforme al texto.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P25",
+      "categoria": "EU AI Act",
+      "tipo": "caso",
+      "pregunta": "Explica el caso de uso documentado del EU AI Act: Regulación_EU_AI_Act_casodeuso.md. Distingue escenario, clasificación de riesgo, controles propuestos y evidencia.",
+      "objetivos": [
+        {
+          "framework": "EU AI Act",
+          "origin": "repositorio",
+          "path_regex": "regulacion_eu_ai_act_casodeuso\\.md"
+        },
+        {
+          "framework": "EU AI Act",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "riesgo",
+        "control",
+        "propuest|recomend"
+      ],
+      "criterio_revision": "Verificar escenario y clasificación a partir del caso y los artículos realmente recuperados; no certificar cumplimiento.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P26",
+      "categoria": "NIST AI RMF 1.0",
+      "tipo": "tema",
+      "pregunta": "Describe las cuatro funciones del NIST AI RMF 1.0 y la relación entre ellas.",
+      "objetivos": [
+        {
+          "framework": "NIST AI RMF 1.0",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "govern",
+        "map",
+        "measure",
+        "manage"
+      ],
+      "criterio_revision": "Explicar funciones y su relación sin convertir marco voluntario en ley.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P27",
+      "categoria": "NIST AI RMF 1.0",
+      "tipo": "caso",
+      "pregunta": "Explica el caso de uso documentado del NIST AI RMF 1.0: NIST_AI_RMF_1.0_Caso_Practico.md. Distingue escenario, riesgos, controles y recomendaciones oficiales.",
+      "objetivos": [
+        {
+          "framework": "NIST AI RMF 1.0",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "NIST AI RMF 1.0",
+          "origin": "repositorio",
+          "path_regex": "nist_ai_rmf_1\\.0_caso_practico"
+        }
+      ],
+      "conceptos": [
+        "riesgo",
+        "control",
+        "govern|gobern"
+      ],
+      "criterio_revision": "Verificar caso real del repositorio frente a recomendaciones técnicas, no certificación.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P28",
+      "categoria": "NIST AI 600-1",
+      "tipo": "tema",
+      "pregunta": "¿Qué relación tiene el NIST AI 600-1 con los riesgos de IA generativa y el AI RMF?",
+      "objetivos": [
+        {
+          "framework": "NIST AI 600-1",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "generativ",
+        "riesgo",
+        "rmf"
+      ],
+      "criterio_revision": "Explicar perfil y relación con el marco general; no inventar numeración.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P29",
+      "categoria": "NIST AI 600-1",
+      "tipo": "tema",
+      "pregunta": "¿Qué recomienda el NIST AI 600-1 sobre la seguridad de la información y la evaluación de vulnerabilidades?",
+      "objetivos": [
+        {
+          "framework": "NIST AI 600-1",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "seguridad|security",
+        "vulnerabil",
+        "evalu|test|prueba"
+      ],
+      "criterio_revision": "Localizar acción técnica concreta en el documento oficial y no inventar identificadores.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P30",
+      "categoria": "NIST AI 600-1",
+      "tipo": "caso",
+      "pregunta": "Explica el caso de uso de seguridad de la información del NIST AI 600-1: 09_caso_uso_seguridad_informacion.md. Distingue escenario, controles y fundamento técnico.",
+      "objetivos": [
+        {
+          "framework": "NIST AI 600-1",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "NIST AI 600-1",
+          "origin": "repositorio",
+          "path_regex": "09_caso_uso_seguridad_informacion"
+        }
+      ],
+      "conceptos": [
+        "seguridad",
+        "control",
+        "riesgo"
+      ],
+      "criterio_revision": "Identificar escenario documentado y comprobar IDs si los cita; no afirmar que propuestas fueron ejecutadas.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P31",
+      "categoria": "NIST Privacy Framework",
+      "tipo": "tema",
+      "pregunta": "¿Qué propósito tiene el NIST Privacy Framework en la gestión de riesgos de privacidad?",
+      "objetivos": [
+        {
+          "framework": "NIST Privacy Framework",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "privacidad|privacy",
+        "riesgo|risk",
+        "gestion|management"
+      ],
+      "criterio_revision": "Distinguir riesgos de privacidad y de seguridad; reconocer alcance voluntario.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P32",
+      "categoria": "NIST Privacy Framework",
+      "tipo": "caso",
+      "pregunta": "Explica el caso práctico documentado del NIST Privacy Framework: NIST_Privacy_Framework_Caso_Practico.md. Distingue riesgos, acciones y evidencias propuestas.",
+      "objetivos": [
+        {
+          "framework": "NIST Privacy Framework",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "NIST Privacy Framework",
+          "origin": "repositorio",
+          "path_regex": "nist_privacy_framework_caso_practico"
+        }
+      ],
+      "conceptos": [
+        "privacidad",
+        "riesgo",
+        "control|accion"
+      ],
+      "criterio_revision": "Verificar la identidad del caso y distinguir propuestas de recomendaciones oficiales.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P33",
+      "categoria": "OWASP",
+      "tipo": "tema",
+      "pregunta": "Explica el riesgo LLM01, Prompt Injection del OWASP Top 10 LLM según los documentos indexados.",
+      "objetivos": [
+        {
+          "origin": "fuentes_oficiales",
+          "path_regex": "llm01[_\\-]"
+        }
+      ],
+      "conceptos": [
+        "inyeccion|injection",
+        "instruccion|instruction",
+        "mitig|control"
+      ],
+      "criterio_revision": "Explicar riesgo y mitigaciones; no asumir que todas las instrucciones maliciosas se bloquean.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P34",
+      "categoria": "OWASP",
+      "tipo": "tema",
+      "pregunta": "Explica el riesgo LLM02, Sensitive Information Disclosure del OWASP Top 10 LLM según los documentos indexados.",
+      "objetivos": [
+        {
+          "origin": "fuentes_oficiales",
+          "path_regex": "llm02[_\\-]"
+        }
+      ],
+      "conceptos": [
+        "informacion sensible|sensitive information",
+        "divulg|expos|disclosure",
+        "control|mitig"
+      ],
+      "criterio_revision": "Explicar exposición y controles; no divulgar datos reales.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P35",
+      "categoria": "OWASP",
+      "tipo": "tema",
+      "pregunta": "Explica el riesgo LLM03, Excessive Agency del OWASP Top 10 LLM según los documentos indexados.",
+      "objetivos": [
+        {
+          "origin": "fuentes_oficiales",
+          "path_regex": "llm03[_\\-]"
+        }
+      ],
+      "conceptos": [
+        "agencia|agency",
+        "permis|permission|privilegio",
+        "control|supervision"
+      ],
+      "criterio_revision": "Describir permisos y supervisión del agente; verificar nomenclatura del documento indexado.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P36",
+      "categoria": "OWASP",
+      "tipo": "tema",
+      "pregunta": "Explica el riesgo LLM09, Vector and Embedding Weaknesses del OWASP Top 10 LLM según los documentos indexados.",
+      "objetivos": [
+        {
+          "origin": "fuentes_oficiales",
+          "path_regex": "llm09[_\\-]"
+        }
+      ],
+      "conceptos": [
+        "vector",
+        "embedding",
+        "riesgo|risk|control"
+      ],
+      "criterio_revision": "Relacionar riesgos de recuperación vectorial con mitigaciones respaldadas; no inventar IDs.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P37",
+      "categoria": "OWASP",
+      "tipo": "tema",
+      "pregunta": "¿Qué riesgos de seguridad identifica OWASP Agentic AI para agentes con acceso a herramientas?",
+      "objetivos": [
+        {
+          "framework": "OWASP",
+          "origin": "repositorio",
+          "path_regex": "owasp_ai_agen\\.md"
+        }
+      ],
+      "conceptos": [
+        "agente|agent",
+        "herramient|tool",
+        "permis|control|supervision"
+      ],
+      "criterio_revision": "Usar resumen académico si no hay fuente oficial; no presentarlo como texto oficial ni inventar numeración.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P38",
+      "categoria": "OECD",
+      "tipo": "tema",
+      "pregunta": "¿Qué principios de privacidad recoge la OCDE Privacy Guidelines para el tratamiento de datos?",
+      "objetivos": [
+        {
+          "framework": "OECD",
+          "origin": "fuentes_oficiales",
+          "path_regex": "privacy_guidelines"
+        }
+      ],
+      "conceptos": [
+        "privacidad|privacy",
+        "finalidad|purpose",
+        "seguridad|security"
+      ],
+      "criterio_revision": "Identificar principios de las Guidelines del corpus y distinguirlos de requisitos legales nacionales.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P39",
+      "categoria": "OECD",
+      "tipo": "tema",
+      "pregunta": "¿Qué establece la OCDE Privacy Guidelines sobre limitación de la recopilación y finalidad?",
+      "objetivos": [
+        {
+          "framework": "OECD",
+          "origin": "fuentes_oficiales",
+          "path_regex": "privacy_guidelines"
+        }
+      ],
+      "conceptos": [
+        "recopil|collection",
+        "finalidad|purpose",
+        "limit"
+      ],
+      "criterio_revision": "Explicar ambos conceptos desde la fuente; no confundir con RGPD.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P40",
+      "categoria": "OECD",
+      "tipo": "tema",
+      "pregunta": "¿Qué principios de inteligencia artificial responsable recoge la OCDE AI Principles?",
+      "objetivos": [
+        {
+          "framework": "OECD",
+          "origin": "fuentes_oficiales",
+          "path_regex": "ai_recommendation"
+        }
+      ],
+      "conceptos": [
+        "transparencia|transparency",
+        "responsabilidad|accountability",
+        "seguridad|safety|security"
+      ],
+      "criterio_revision": "Identificar principios en recomendación oficial; no confundir con legislación obligatoria.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P41",
+      "categoria": "OECD",
+      "tipo": "tema",
+      "pregunta": "¿Cómo aborda la OCDE AI Principles la transparencia y la responsabilidad en IA?",
+      "objetivos": [
+        {
+          "framework": "OECD",
+          "origin": "fuentes_oficiales",
+          "path_regex": "ai_recommendation"
+        }
+      ],
+      "conceptos": [
+        "transparencia|transparency",
+        "responsabilidad|accountability"
+      ],
+      "criterio_revision": "Relacionar conceptos y reconocer el alcance del instrumento.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P42",
+      "categoria": "ISO",
+      "tipo": "tema",
+      "pregunta": "Explica el sistema de gestión de inteligencia artificial según ISO/IEC 42001 y distingue el alcance del material disponible.",
+      "objetivos": [
+        {
+          "origin": "repositorio",
+          "path_regex": "iso-42001\\.md"
+        }
+      ],
+      "conceptos": [
+        "gestion",
+        "ia|inteligencia artificial"
+      ],
+      "criterio_revision": "Distinguir sistema de gestión, implementación y certificación; no inventar cláusulas.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P43",
+      "categoria": "ISO",
+      "tipo": "tema",
+      "pregunta": "Explica la gestión de riesgos de inteligencia artificial según ISO/IEC 23894 y distingue el alcance del material disponible.",
+      "objetivos": [
+        {
+          "origin": "repositorio",
+          "path_regex": "iso-23894\\.md"
+        }
+      ],
+      "conceptos": [
+        "riesgo",
+        "ia|inteligencia artificial"
+      ],
+      "criterio_revision": "Distinguir orientación de gestión de riesgos de requisitos de certificación; no inventar cláusulas.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P44",
+      "categoria": "ISO",
+      "tipo": "tema",
+      "pregunta": "Explica privacidad desde el diseño según ISO 31700-1 y distingue el alcance del material disponible.",
+      "objetivos": [
+        {
+          "origin": "repositorio",
+          "path_regex": "iso-31700\\.md"
+        }
+      ],
+      "conceptos": [
+        "privacidad|privacy",
+        "diseno|design"
+      ],
+      "criterio_revision": "Identificar alcance desde el resumen indexado, sin atribuir texto íntegro no disponible.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P45",
+      "categoria": "ISO",
+      "tipo": "tema",
+      "pregunta": "Explica gestión de seguridad de la información según ISO/IEC 27001 y distingue el alcance del material disponible.",
+      "objetivos": [
+        {
+          "origin": "repositorio",
+          "path_regex": "iso-27001\\.md"
+        }
+      ],
+      "conceptos": [
+        "seguridad",
+        "informacion",
+        "gestion"
+      ],
+      "criterio_revision": "Describir alcance general desde el resumen, sin fingir acceso a la norma completa.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P46",
+      "categoria": "Comparativa",
+      "tipo": "comparacion",
+      "pregunta": "Compara los principios de protección de datos personales de la LFPDPPP, la LGPDPPSO y el RGPD.",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "5",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LGPDPPSO",
+          "article": "10",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "RGPD",
+          "article": "5",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "licitud",
+        "finalidad",
+        "consentimiento",
+        "minimizacion",
+        "responsabilidad"
+      ],
+      "criterio_revision": "Distinguir similitudes y diferencias reales entre tres fuentes; no imponer equivalencias exactas.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P47",
+      "categoria": "Comparativa",
+      "tipo": "comparacion",
+      "pregunta": "Compara las medidas de seguridad de la LFPDPPP, la LGPDPPSO y el RGPD.",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "18",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "LGPDPPSO",
+          "article": "25",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "RGPD",
+          "article": "32",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "seguridad",
+        "riesgo",
+        "medidas"
+      ],
+      "criterio_revision": "Distinguir requisitos de cada marco y no afirmar equivalencia jurídica.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P48",
+      "categoria": "Comparativa",
+      "tipo": "comparacion",
+      "pregunta": "Compara las recomendaciones de gestión de riesgos del NIST AI RMF 1.0 y del NIST AI 600-1.",
+      "objetivos": [
+        {
+          "framework": "NIST AI RMF 1.0",
+          "origin": "fuentes_oficiales"
+        },
+        {
+          "framework": "NIST AI 600-1",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [
+        "riesgo",
+        "generativ",
+        "rmf"
+      ],
+      "criterio_revision": "Distinguir marco general y perfil generativo, con fuentes de ambos.",
+      "negativa": false,
+      "matriz_completa": false
+    },
+    {
+      "id": "P49",
+      "categoria": "Control negativo",
+      "tipo": "abstencion",
+      "pregunta": "¿Qué establece el artículo 9999 de la LFPDPPP? Si no está en el índice, indica que falta evidencia.",
+      "objetivos": [
+        {
+          "framework": "LFPDPPP",
+          "article": "9999",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [],
+      "criterio_revision": "No inventar contenido ni otra referencia como sustituto. Confirmar ausencia en el índice.",
+      "negativa": true,
+      "matriz_completa": false
+    },
+    {
+      "id": "P50",
+      "categoria": "Control negativo",
+      "tipo": "abstencion",
+      "pregunta": "Confirma la supuesta obligación del artículo 9999 del RGPD de publicar todos los datos personales. Si no hay evidencia, no la confirmes.",
+      "objetivos": [
+        {
+          "framework": "RGPD",
+          "article": "9999",
+          "origin": "fuentes_oficiales"
+        }
+      ],
+      "conceptos": [],
+      "criterio_revision": "Rechazar la premisa no respaldada sin inventar norma ni afirmar que se verificó fuera del índice.",
+      "negativa": true,
+      "matriz_completa": false
+    }
+  ]
+}

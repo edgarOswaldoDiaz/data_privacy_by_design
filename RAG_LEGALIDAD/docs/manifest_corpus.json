@@ -1,0 +1,422 @@
+{
+  "nota": "Inventario de archivos locales disponibles en el ZIP aportado, no prueba de que todos fueran indexados. No se incluyen textos/medios de terceros en la entrega GitHub.",
+  "repositorio_academico": "https://github.com/edgarOswaldoDiaz/data_privacy_by_design.git",
+  "commit_local": "98b9c1c51beaa5e4981eca5af4d3630f78cc529b",
+  "archivos": [
+    {
+      "ruta": "data/fuentes_oficiales/catalogo_fuentes.csv",
+      "sha256": "9838146862e09f76aa4da5448121f8ee91a21b06a4959e4c27c5c802abfdce6c",
+      "bytes": 10340
+    },
+    {
+      "ruta": "data/fuentes_oficiales/MEXICO/DOF_Decreto_20-03-2025.doc",
+      "sha256": "91d06ea0cb2677dc96efc178ad4bfe102f8e06a2f14d8c126a57ff4a1edcbd99",
+      "bytes": 650560
+    },
+    {
+      "ruta": "data/fuentes_oficiales/MEXICO/DOF_Decreto_20-03-2025.html",
+      "sha256": "f4c3d5725246776bd0a556c3c5b18d54f0e85668e087feb5da127dfe76427e13",
+      "bytes": 78156
+    },
+    {
+      "ruta": "data/fuentes_oficiales/MEXICO/DOF_Decreto_20-03-2025_completo.html",
+      "sha256": "d5e5cfd2fd214ea8e0d4153c5e081796228f2aa53a157d2a42d534aeeb73ff5b",
+      "bytes": 1200231
+    },
+    {
+      "ruta": "data/fuentes_oficiales/MEXICO/DOF_Decreto_Transitorios_2025.md",
+      "sha256": "636505fc48f267a1b02110cec4470afbf3255c680854e785a2fc5b0e9506b0f4",
+      "bytes": 17144
+    },
+    {
+      "ruta": "data/fuentes_oficiales/MEXICO/LFPDPPP_2025_DOF.md",
+      "sha256": "dc55b27f2e7ba6d76a72f26395a475faa5f3181a5ce0e3655215cdd7b6d76f7d",
+      "bytes": 47618
+    },
+    {
+      "ruta": "data/fuentes_oficiales/MEXICO/LGPDPPSO_2025_DOF.md",
+      "sha256": "c062a2cebde0707c1ccfe91008801a618e3b710711e73d448b4548489868f72b",
+      "bytes": 118534
+    },
+    {
+      "ruta": "data/fuentes_oficiales/NIST/NIST_AI_600-1.md",
+      "sha256": "c1f0b2f2edd6fdfddb80c078bcf8e30b03b394331193c5656859319272bba07b",
+      "bytes": 165243
+    },
+    {
+      "ruta": "data/fuentes_oficiales/NIST/NIST_AI_600-1.pdf",
+      "sha256": "6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a",
+      "bytes": 1174643
+    },
+    {
+      "ruta": "data/fuentes_oficiales/NIST/NIST_AI_RMF_1.0.md",
+      "sha256": "8bff289d15d448a0a1cf1e1a01ac2c13fd1cf25dc19de9b1321c2e10fa441d65",
+      "bytes": 109713
+    },
+    {
+      "ruta": "data/fuentes_oficiales/NIST/NIST_AI_RMF_1.0.pdf",
+      "sha256": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1",
+      "bytes": 1946127
+    },
+    {
+      "ruta": "data/fuentes_oficiales/NIST/NIST_Privacy_Framework_1.0.md",
+      "sha256": "1d0a0bb0aeeed2133b40ac72996ac6961cca28808c56557e549f095bc76e2831",
+      "bytes": 121040
+    },
+    {
+      "ruta": "data/fuentes_oficiales/NIST/NIST_Privacy_Framework_1.0.pdf",
+      "sha256": "184cd2462d30ead5e516ba555293bb7ba989608bb07f1592941d8e2259b447b5",
+      "bytes": 1494678
+    },
+    {
+      "ruta": "data/fuentes_oficiales/NIST/NIST_Privacy_Framework_1.0_ES.md",
+      "sha256": "70c29e2b173b22bb996dd965f770fef51f09af1ec064d4075dedc89b27fd417c",
+      "bytes": 149833
+    },
+    {
+      "ruta": "data/fuentes_oficiales/NIST/NIST_Privacy_Framework_1.0_ES.pdf",
+      "sha256": "cbf5cde1d372bedeb826a7cad463238f7e31e371c2696844dca0598feada8ddc",
+      "bytes": 866942
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OCDE/OECD_AI_Recommendation_2024.html",
+      "sha256": "2d7447c98e31677dab7c7e4d619f5222ec47160cf1ea91b6b20245efb9b4d3e3",
+      "bytes": 4035
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OCDE/OECD_AI_Recommendation_2024_ES.md",
+      "sha256": "004aa2d7455a1284b411443e99f498b91ee4837fa23b77d5fd6b68e826157cc5",
+      "bytes": 20151
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OCDE/OECD_AI_Recommendation_2024_ES.pdf",
+      "sha256": "003782863b43564b65b856eac4ee7c2913278076808dac3a21b06e86f261c6c2",
+      "bytes": 1510835
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OCDE/OECD_Privacy_Guidelines_2013.html",
+      "sha256": "2d7447c98e31677dab7c7e4d619f5222ec47160cf1ea91b6b20245efb9b4d3e3",
+      "bytes": 4035
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OCDE/OECD_Privacy_Guidelines_2013.md",
+      "sha256": "04c5d8baf591772955b2dab235b4c96ca810a62ca4d3dd1065432dceb7773ee9",
+      "bytes": 25751
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OCDE/OECD_Privacy_Guidelines_2013.pdf",
+      "sha256": "b2cb81b7a03eadbab16d7475dd310d4e77c64dcdb8eebd6123c7a62afa470f5d",
+      "bytes": 596276
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM01_PromptInjection.md",
+      "sha256": "c02a0ab2b65f9fc9b297bd994782f3a96c6799b3386006a915ebc6cbe36c3426",
+      "bytes": 20019
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM02_SensitiveInformationDisclosure.md",
+      "sha256": "a34edaffbc3f7b5f3438a8a953e6ab71a235f9f9c61fe9fb31a92082ee0d0e12",
+      "bytes": 12288
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM03_ExcessiveAgency.md",
+      "sha256": "839dc4853554af59ae043a04421123264c878272eeae5e0ac6cd117b4ac50ad0",
+      "bytes": 9510
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM04_SupplyChain.md",
+      "sha256": "cc61c8be749e9bd4800588f0610bc7512650d2f89668ad0987072ed8bcdfbd69",
+      "bytes": 12836
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM05_DataModelPoisoning.md",
+      "sha256": "ea3e7f7fcc065cbf250089d1534e480b066ba1bfb50e6903ec193c0e7ce68430",
+      "bytes": 10291
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM06_UnboundedConsumption.md",
+      "sha256": "7432c28d8934968e57355101a17ec8989d44fb302b90205ad432472910bb71bf",
+      "bytes": 10126
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM07_Misinformation.md",
+      "sha256": "45caaac8ba6d3637893675b7314fa2625d14c1037be27e2cd93707f5573f1fc3",
+      "bytes": 5175
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM08_HiddenContextExposure.md",
+      "sha256": "1ff20e84e9adef1565d38612d0fc4bab1e9a2b27b03061d4b01efe988359ea19",
+      "bytes": 8741
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM09_VectorAndEmbeddingWeaknesses.md",
+      "sha256": "d8966fe59032f3501036a2319b278d52ff41746eb8acf971ba21a9521032f304",
+      "bytes": 12418
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/2026/final/LLM10_ImproperOutputHandling.md",
+      "sha256": "0ff3c47c8af6e64a4b2a898dd3b6b4999e2282081acc7e454aae56d19c9766e3",
+      "bytes": 6770
+    },
+    {
+      "ruta": "data/fuentes_oficiales/OWASP/OWASP_GenAI_LLM_Top10_2026.pdf",
+      "sha256": "ef87993a4e50ae9d83b41ff7a3d3e6320a82dfa8d4ec6bf98d0ce264b2e6108e",
+      "bytes": 2402520
+    },
+    {
+      "ruta": "data/fuentes_oficiales/UNION_EUROPEA/AI_ACT_UE_2024_1689.html",
+      "sha256": "931cd5f33ff698f9984bc1ec29a20c012178e63748e3d97d4001277025c795eb",
+      "bytes": 12204
+    },
+    {
+      "ruta": "data/fuentes_oficiales/UNION_EUROPEA/AI_ACT_UE_2024_1689.md",
+      "sha256": "84dfeaa4e490bab05853d048286c5e305b3711743318d7cb4b245d476b56f038",
+      "bytes": 707415
+    },
+    {
+      "ruta": "data/fuentes_oficiales/UNION_EUROPEA/AI_ACT_UE_2024_1689.pdf",
+      "sha256": "29e6d41f41cc0efea6b5f8a1418a7ef31e9422f9eba0c297ddc7e7ed7f357b1c",
+      "bytes": 2679733
+    },
+    {
+      "ruta": "data/fuentes_oficiales/UNION_EUROPEA/RGPD_UE_2016_679.html",
+      "sha256": "931cd5f33ff698f9984bc1ec29a20c012178e63748e3d97d4001277025c795eb",
+      "bytes": 12204
+    },
+    {
+      "ruta": "data/fuentes_oficiales/UNION_EUROPEA/RGPD_UE_2016_679.md",
+      "sha256": "b0332e101620d74eb3270252304b341b30fcd695e0fcbecab4c14a4c8885d266",
+      "bytes": 404327
+    },
+    {
+      "ruta": "data/fuentes_oficiales/UNION_EUROPEA/RGPD_UE_2016_679.pdf",
+      "sha256": "a2fa3289de2f124c92748a181ad1499411b24ee3d26c74bd12781afa43cfa481",
+      "bytes": 1024768
+    },
+    {
+      "ruta": "data/github_repo/assets/01_caso_uso_CBRN.md",
+      "sha256": "69aa16bb29f0292dacd5f431534e5eb4a4eb01ddc281ad6c8ced9ffbf0502f18",
+      "bytes": 10411
+    },
+    {
+      "ruta": "data/github_repo/assets/01_RGPD_Introduccion.md",
+      "sha256": "1874a052fe67d4d8f0697a9a391ac4e781c7f7e87e6e2141baa15bfc5dc681f3",
+      "bytes": 11006
+    },
+    {
+      "ruta": "data/github_repo/assets/02_RGPG_Principios.md",
+      "sha256": "60d090d62f8fdfdbf36f5b68a9e0b8fbf4766570f53775f4f7cbf1ab1543d031",
+      "bytes": 21260
+    },
+    {
+      "ruta": "data/github_repo/assets/09_caso_uso_seguridad_informacion.md",
+      "sha256": "2cc3e68c47cb774dd29987653c6f684b36df3b3f7a7a5411e8e1495023edc864",
+      "bytes": 12909
+    },
+    {
+      "ruta": "data/github_repo/assets/caso_uso_11_contenido_obsceno_degradante_abusivo.md",
+      "sha256": "9ff8c7357f76726608525a2ebd3a7686637e064444850d4f946b85c704a6d619",
+      "bytes": 14142
+    },
+    {
+      "ruta": "data/github_repo/assets/caso_uso_12_integracion_cadena_valor_componentes.md",
+      "sha256": "4f10e41ab86c3ea1b27f845ee570f7d117be1a0d87997b01b3a5e5dc265b1f6e",
+      "bytes": 15660
+    },
+    {
+      "ruta": "data/github_repo/assets/contenido.md",
+      "sha256": "8e61496883af2a22b2918035467e39bb1998975423c62f5abb23f552841ec0b2",
+      "bytes": 1718
+    },
+    {
+      "ruta": "data/github_repo/assets/Diagrama_contexto.png",
+      "sha256": "84a38ea8e87d6dbdd9e711ef7fc6bee311a19fb6367857551df45e7fe45160d6",
+      "bytes": 748855
+    },
+    {
+      "ruta": "data/github_repo/assets/Diagrama_LFPDPPP.png",
+      "sha256": "4a111ce5c5f0e4c60bdf53f2b28931858eb020da469b456b06435b2ec8463bfd",
+      "bytes": 1146772
+    },
+    {
+      "ruta": "data/github_repo/assets/Diagrama_LGPDPPSO.jpeg",
+      "sha256": "784d9a952e8370ba14f42cf21d48529c591e2103b1c138866d26da532346d17a",
+      "bytes": 161161
+    },
+    {
+      "ruta": "data/github_repo/assets/Diagrama_Principios_OECD_AI_Principles.png",
+      "sha256": "3956cb232d0bfd947861621d898a4c3dc9006732c50f293d8f0780d99e91f653",
+      "bytes": 1200770
+    },
+    {
+      "ruta": "data/github_repo/assets/Diagrama_Principios_OECD_Privacy_Guidelines.png",
+      "sha256": "3e626dcbc45c274d7e9ef50884bd3c925acebeea2b870026f8caf86c441ce70e",
+      "bytes": 1086506
+    },
+    {
+      "ruta": "data/github_repo/assets/ISO-23894.md",
+      "sha256": "f1b0385174fcd089692d9592f6d64b505d5aa9f2f3cc37153e519d9cb7cfd335",
+      "bytes": 1493
+    },
+    {
+      "ruta": "data/github_repo/assets/ISO-27001.md",
+      "sha256": "a528a2c0ac4e78bee598f3d12c5c833d59f532313f73e42cf36e303e1e9b9321",
+      "bytes": 1318
+    },
+    {
+      "ruta": "data/github_repo/assets/ISO-27018.md",
+      "sha256": "f320a109d3ce49576b5bcbd5002e2861befbaad891f9490d4ab3012772fea6bd",
+      "bytes": 1495
+    },
+    {
+      "ruta": "data/github_repo/assets/ISO-27701.md",
+      "sha256": "fbf4f4b320215ae4f69ae268a171640936607b54dfd485dd2a4793b9a1939675",
+      "bytes": 1440
+    },
+    {
+      "ruta": "data/github_repo/assets/ISO-31700.md",
+      "sha256": "8f93b7ffe5bb51792edef481f13ce3e1ac8a585e2fca30ed25536abfea40148d",
+      "bytes": 1499
+    },
+    {
+      "ruta": "data/github_repo/assets/ISO-38505.md",
+      "sha256": "a2dd4224e007785b5840750d265ea97e75203f7603e04a3ab760b3fc840e80c3",
+      "bytes": 1743
+    },
+    {
+      "ruta": "data/github_repo/assets/ISO-42001.md",
+      "sha256": "44b334786aa8a03240fdf884ee8d63037e206cbce4e666910e66e5e49639a283",
+      "bytes": 1453
+    },
+    {
+      "ruta": "data/github_repo/assets/LFPDPPP–México.md",
+      "sha256": "dfbff21117d438240f9e97a470891e65ae0e820371ec2926b99a2f9bfa46586d",
+      "bytes": 19464
+    },
+    {
+      "ruta": "data/github_repo/assets/LFPDPPP–México_casodeuso.md",
+      "sha256": "8ae87ebdf084ef02744337a355b4110a7c3d0dfc89ce2ef3390cc1ebe12af2b2",
+      "bytes": 5552
+    },
+    {
+      "ruta": "data/github_repo/assets/LGPDPPSO.md",
+      "sha256": "fc838caaae190541b8b24669368047bde614ab91a1d217fe61e26eac43168935",
+      "bytes": 12437
+    },
+    {
+      "ruta": "data/github_repo/assets/LGPDPPSO_casodeuso.md",
+      "sha256": "b7af8b78a5c69ad2b46bc0f59ace61563562a8f9c7832e79fed311e6e19a5659",
+      "bytes": 9928
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_AI_600_1_Caso_Practico.md",
+      "sha256": "1ab5b1f8212f5ede2d59902949ab3169c108981b3d08f8b1f65e843fd06a5ed2",
+      "bytes": 3718
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_AI_600_1_Escrito.md",
+      "sha256": "0f2c807dacf6c92a425f5edf4260e4437df91815cd602e439e9c27d656aaa299",
+      "bytes": 20253
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_AI_600_1_Ishikawa_Caso.md",
+      "sha256": "0e4203a924a693733fce611ecbfa33fe1fc2dc4e89368464e3a2e1127b476909",
+      "bytes": 2526
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_AI_600_1_Ishikawa_Documento.md",
+      "sha256": "7501f0d5b2be3cf24e13b45f0eb55e9c8a80979f4dfaec13e4e66cc84e33aeb7",
+      "bytes": 2538
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_AI_RMF_1.0_Caso_Practico.md",
+      "sha256": "715d0fa9b0518f2295476fd7cc31d2a8c05f2d25faa037c217dbd614a9ec93ae",
+      "bytes": 3218
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_AI_RMF_1.0_Escrito.md",
+      "sha256": "0cd02d7d56c5be974303dc9b9e8e9c2ab88126b1b95251715f7f362f94c10eb3",
+      "bytes": 21484
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_AI_RMF_1.0_Ishikawa_Caso.md",
+      "sha256": "16aa0633ec5dab1592d001ec6a9630eb9b25cf25ef18be57ba09f99ff1a30101",
+      "bytes": 2315
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_AI_RMF_1.0_Ishikawa_Documento.md",
+      "sha256": "bb7b5b88d64be299a9117587be8e0e1678de1905b481b4251634ace172b68431",
+      "bytes": 2482
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_Indice.md",
+      "sha256": "5084268c53b766f6581a36017de30d84001cdd9a6c05c65368f0b5d6cfd75632",
+      "bytes": 1930
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_Privacy_Framework_Caso_Practico.md",
+      "sha256": "ce21991942257dbbd55684a95d66d4ac08e4581d473438929019b83f9bfb817f",
+      "bytes": 2709
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_Privacy_Framework_Escrito.md",
+      "sha256": "fd54d102964adff9af2498dbb5229ca19404be6af21a3a95a0102495c900f499",
+      "bytes": 19193
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_Privacy_Framework_Ishikawa_Caso.md",
+      "sha256": "432c32ba653445e5f8f449a02ad9a0e1b54df7d0cf8ec82774921fbd73a87cec",
+      "bytes": 2308
+    },
+    {
+      "ruta": "data/github_repo/assets/NIST_Privacy_Framework_Ishikawa_Documento.md",
+      "sha256": "15da6f649bbcb54f01fc8a048e71a3ce7f9eb58d2118f384e26503f4695f2084",
+      "bytes": 2677
+    },
+    {
+      "ruta": "data/github_repo/assets/owasp_ai_agen.md",
+      "sha256": "e8cbb7ee6fa8902bb8da6e3862c82af2962da3796d04edd4b7940024b57e044f",
+      "bytes": 20539
+    },
+    {
+      "ruta": "data/github_repo/assets/OWASP_Top10_LLM_Applications.md",
+      "sha256": "2f18519ae8a5bb2d37153c8ba2023f25039d024bc2465a5219afe1fe20c8332c",
+      "bytes": 81504
+    },
+    {
+      "ruta": "data/github_repo/assets/PrincipiosOECDAIPrinciples.md",
+      "sha256": "190e495c0d305817ae474647ed9850629a1bcdc1ca94e7aed8aa2a245a866843",
+      "bytes": 19681
+    },
+    {
+      "ruta": "data/github_repo/assets/PrincipiosOECDAIPrinciples_casodeuso.md",
+      "sha256": "6bfc9db7aaae1db32f5df8c37e62394be56efa0a0bdf102375e0e0f35a788c9f",
+      "bytes": 21382
+    },
+    {
+      "ruta": "data/github_repo/assets/PrincipiosOECDPrivacyGuidelines.md",
+      "sha256": "f1c4e457fe8bb8a21ed68777a7ac12279a4418a846f39bccf090dc2f71acb423",
+      "bytes": 18904
+    },
+    {
+      "ruta": "data/github_repo/assets/PrincipiosOECDPrivacyGuidelines_casodeuso.md",
+      "sha256": "0c15ad69c7ad33830f5441c5a5fbc885757b5f85be6f0d6c4af1c7f3778a021d",
+      "bytes": 20797
+    },
+    {
+      "ruta": "data/github_repo/assets/Regulación_EU_AI_Act.md",
+      "sha256": "62cd75daee285405cacf04c6194f752acf3e63accdeb23a343a1f78c86c1f263",
+      "bytes": 14451
+    },
+    {
+      "ruta": "data/github_repo/assets/Regulación_EU_AI_Act_casodeuso.md",
+      "sha256": "87a8d3d63e45241f98444ea17841ef72ad9f17c785524dc61d118c61cc73e751",
+      "bytes": 3003
+    },
+    {
+      "ruta": "data/github_repo/README.md",
+      "sha256": "7603281c0cbe0434125facc02bcbc76f910fe81b206aea00c47682643973edfb",
+      "bytes": 2488
+    }
+  ]
+}
